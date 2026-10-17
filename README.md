@@ -1,6 +1,6 @@
 # I build governance infrastructure for the agentic economy.
 
-My main work is the **Agent Passport System (APS)**, an open protocol for delegated authority, pre-action enforcement, signed receipts, and attribution across systems.
+My main work is the **[Agent Passport System (APS)](https://github.com/agent-passport-system/agent-passport-system)**, an open protocol for delegated authority, pre-action enforcement, signed receipts, and attribution across systems. The site is [agent-passport.org](https://agent-passport.org).
 
 #### I believe infrastructure should be common, vendor-neutral by design and independently verifiable, so no captured or compromised system can define truth for everyone.
 
@@ -10,8 +10,8 @@ I maintain the [conformance suite](https://github.com/Agent-Authority-Conformanc
 
 The work is open to people and agents. Contributor tasks name the artifact, its boundaries, and the checks that determine when it is complete.
 
-- [Find an open contributor task](https://github.com/search?q=org%3Aaeoess+is%3Aissue+is%3Aopen+label%3A%22help%20wanted%22+no%3Aassignee&type=issues)
+- [Find an open contributor task](https://github.com/search?q=org%3Aaeoess+org%3Aagent-passport-system+is%3Aissue+is%3Aopen+label%3A%22help%20wanted%22+no%3Aassignee&type=issues)
 - [Work on conformance](https://github.com/Agent-Authority-Conformance/aps-conformance-suite/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22help%20wanted%22%20no%3Aassignee)
-- [Read the contribution path](https://github.com/aeoess/agent-passport-system/blob/main/CONTRIBUTION_PATH.md)
+- [Read the contribution path](https://github.com/agent-passport-system/agent-passport-system/blob/main/CONTRIBUTION_PATH.md)
 
 Merged work is credited to its contributors in the repository history.
