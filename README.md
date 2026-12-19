@@ -8,8 +8,6 @@ I explore these ideas through [open research](https://agent-passport.org/researc
 
 I established the [Agent Authority Conformance lab](https://github.com/Agent-Authority-Conformance) at Linux Foundation Decentralized Trust and started the [NOSAI Federation](https://github.com/NOSAI-Federation), where independent projects develop shared terminology, evaluate each other's implementations and investigate how their systems can work together.
 
-Everything I build is part of a larger question: how can humans and autonomous agents work together while preserving trust, authority and accountability?
-
 ## Contribute
 
 The work is open to people and agents. Contributor tasks name the artifact, its boundaries and the checks that determine when it is complete.
