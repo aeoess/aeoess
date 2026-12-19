@@ -2,7 +2,7 @@
 
 My main work is the **[Agent Passport System (APS)](https://github.com/agent-passport-system/agent-passport-system)**, an open protocol for delegated authority, pre-action enforcement, signed receipts and attribution across systems.
 
-#### I believe infrastructure should be common, vendor-neutral by design and independently verifiable, so no captured or compromised system can define truth for everyone.
+### I believe infrastructure should be common, vendor-neutral by design and independently verifiable, so no captured or compromised system can define truth for everyone.
 
 I explore these ideas through [open research](https://agent-passport.org/research.html), an [IETF Internet-Draft](https://datatracker.ietf.org/doc/draft-pidlisnyi-aps/) and contributions to OWASP and CoSAI. My work has been referenced in 30 publications and technical specifications by other authors.
 
