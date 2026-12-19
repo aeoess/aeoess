@@ -4,7 +4,7 @@ My main work is the **[Agent Passport System (APS)](https://github.com/agent-pas
 
 #### I believe infrastructure should be common, vendor-neutral by design and independently verifiable, so no captured or compromised system can define truth for everyone.
 
-I explore these ideas through [open research](https://agent-passport.org/research.html), an [IETF Internet-Draft](https://datatracker.ietf.org/doc/draft-pidlisnyi-aps/) and contributions to OWASP and CoSAI. My work has been referenced in 30 publications and technical specifications by other authors.
+I explore these ideas through [open research](https://agent-passport.org/research.html), an [IETF Internet-Draft](https://datatracker.ietf.org/doc/draft-pidlisnyi-aps/) and contributions to OWASP and CoSAI. 
 
 I established the [Agent Authority Conformance lab](https://github.com/Agent-Authority-Conformance) at Linux Foundation Decentralized Trust and started the [NOSAI Federation](https://github.com/NOSAI-Federation), where independent projects develop shared terminology, evaluate each other's implementations and investigate how their systems can work together.
 
